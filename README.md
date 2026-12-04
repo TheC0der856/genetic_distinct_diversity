@@ -1,7 +1,7 @@
 Main Calculations:
 
 
-To identify KBAs using Δ⁺ with your own dataset follow the instructions on this webpage: https://rpubs.com/Who_could_this_be_2/1376052. If you have a (small) microsatellite dataset you can also try this app: https://jth1smyaccounhuijk56yesyname.shinyapps.io/Distinct_Genetic_Diversity_App/. For more information on how to use the app, download the manual. Code used to program the app is publically available at https://github.com/TheC0der856/genvers. 
+To identify KBAs using Δ⁺ with your own dataset follow the instructions on this webpage: https://rpubs.com/Who_could_this_be_2/1376052. (You can also try this app: https://github.com/TheC0der856/genvers. Since not many people were using the app, it is not available as a shiny app anymore but it can still be used. Download the code. Download R if not already installed and open app.R. Press run. For more information on how to use the app, read the manual.)
 
 
 To calculate correlations, identify KBAs, and display the ratios of KBAs identified between different methods different scripts were used that all start with genetic_D&D. 
