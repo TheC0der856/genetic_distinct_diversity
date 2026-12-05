@@ -12,12 +12,11 @@ if (!file.exists(output_folder_path)) {
 ######################### Format data frame into an Genind Object #####################################
 ######################### to enable easy processing with R ############################################
 
+# sort data frame, so all individuals of a population should follow each other without gaps
+original_file <- as.data.frame(original_file)[order(as.data.frame(original_file)[, 2]), ]
 # Save the ID of the individual as a vector to add it later to the genind object
 individual <- as.vector(original_file[1]$...1)
 population <- as.vector(original_file$...2)
-# df2genind() assumes a data frame, not a tribble object
-# sort data frame, so all individuals of a population should follow each other without gaps
-original_file <- as.data.frame(original_file)[order(as.data.frame(original_file)[, 2]), ]
 # remove information about site and ID from the data frame
 data_frame_without_information <- original_file %>% select(-c(1, 2)) 
 
